@@ -22,4 +22,4 @@ The model achieved 81% accuracy, yet it missed 42% of customers who left. The [c
 
 Each project links to a runnable notebook and the original output. Run the cells in order in Colab. Some datasets require internet access. The health examples are educational.
 
-These projects originated in CSC 349 at Saint Joseph’s University. [Original notebooks, written analyses and Python foundations](https://github.com/VladyslavBiblyi/CSC-349-OL1/tree/course-archive) are preserved in the archive.
+These projects originated in CSC 349 at Saint Joseph’s University. [Original notebooks, written analyses and Python foundations](https://github.com/VladyslavBiblyi/machine-learning/tree/course-archive) are preserved in the archive.

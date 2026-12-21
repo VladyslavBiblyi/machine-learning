@@ -1,6 +1,6 @@
 # Customer churn prediction
 
-[Notebook](churn_classification.ipynb) · [Run in Colab](https://colab.research.google.com/github/VladyslavBiblyi/CSC-349-OL1/blob/main/customer-churn/churn_classification.ipynb) · [Saved results](https://github.com/VladyslavBiblyi/CSC-349-OL1/blob/course-archive/HW3/churn_classification.ipynb) · [All projects](../)
+[Notebook](churn_classification.ipynb) · [Run in Colab](https://colab.research.google.com/github/VladyslavBiblyi/machine-learning/blob/main/customer-churn/churn_classification.ipynb) · [Saved results](https://github.com/VladyslavBiblyi/machine-learning/blob/course-archive/HW3/churn_classification.ipynb) · [All projects](../)
 
 The classifier caught 58% of churners on the 80/20 split, even with 81% overall accuracy.
 
