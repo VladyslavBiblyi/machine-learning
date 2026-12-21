@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="150" viewBox="0 0 760 150" role="img"><title>Of actual churners, 58% were detected and 42% missed</title>
+<rect width="760" height="150" rx="12" fill="#f3f7fb"/>
+<g font-family="Arial,sans-serif" font-size="18" font-weight="bold">
+<text x="30" y="36" fill="#153652">Customers who left · 373 in the test set</text>
+<rect x="30" y="55" width="406" height="52" fill="#006960"/><rect x="436" y="55" width="294" height="52" fill="#973f21"/>
+<g text-anchor="middle" fill="white"><text x="233" y="87">58% identified</text><text x="583" y="87">42% missed</text></g>
+<text x="30" y="132" fill="#40556b" font-size="14" font-weight="normal">Telco customer churn · 80/20 split · rounded percentages</text></g></svg>

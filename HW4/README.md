@@ -1,0 +1,7 @@
+# Heart disease classification
+
+[Notebook](heart_disease_classification.ipynb) · [Written analysis](Analysis.ipynb) · [Open in Colab](https://colab.research.google.com/github/VladyslavBiblyi/CSC-349-OL1/blob/main/HW4/heart_disease_classification.ipynb) · [All projects](../)
+
+The support vector classifier reached a ROC AUC of 0.964 compared with 0.873 for the decision tree on this test set. The tree makes the decision rules easier to inspect.
+
+Compare the ROC curves with the feature importance discussion. An importance score measures how a tree uses a variable. It does not indicate the direction of an association.
