@@ -17,9 +17,8 @@ The model achieved 81% accuracy, yet it missed 42% of customers who left. The [c
 | [Wine clustering](wine-clustering/) | The strongest cluster separation and the closest match to cultivar labels came from different methods. |
 | [Network events](network-event-preprocessing/) | Failed logins showed the strongest reported correlation with the event label, at 0.36. |
 | [Heart disease classification](heart-disease-classification/) | The support vector classifier reached 0.964 ROC AUC and the decision tree reached 0.873. |
-| [Diabetes ensembles](diabetes-ensembles/) | Hard voting led on accuracy. Soft voting caught more positive cases. |
-| [Neural network regularization](neural-network-regularization/) | Dropout improved test accuracy from 73.38% to 77.27% in the saved run. |
+| [Diabetes classification](diabetes-models/) | AdaBoost and a neural network had similar ROC AUC scores but identified 31 and 7 of the 54 positives respectively. |
 
-Each project links to a runnable notebook and the original output. Run the cells in order in Colab. Some datasets require internet access. The health examples are educational.
+Each project links to a notebook with results or a saved run. Run the cells in order in Colab. Some datasets require internet access. The health examples are educational.
 
-These projects originated in CSC 349 at Saint Joseph’s University. [Original notebooks, written analyses and Python foundations](https://github.com/VladyslavBiblyi/machine-learning/tree/course-archive) are preserved in the archive.
+Based on work at Saint Joseph’s University. [Original notebooks, written analyses and Python foundations](https://github.com/VladyslavBiblyi/machine-learning/tree/course-archive) are preserved in the archive.
