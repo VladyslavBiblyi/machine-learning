@@ -1,26 +1,25 @@
 # Applied machine learning
 
-**Saint Joseph’s University · CSC 349** · [Portfolio](https://github.com/VladyslavBiblyi/Portfolio)
+[Portfolio](https://github.com/VladyslavBiblyi/Portfolio) · [Counter-Strike analysis](https://github.com/VladyslavBiblyi/Portfolio/tree/main/counter-strike/) · [Music classification](https://github.com/VladyslavBiblyi/Portfolio/tree/main/viral-songs/)
 
-## [Which customers are likely to leave?](HW3/)
+## [Customer churn prediction](customer-churn/)
 
-The churn classifier reached **81% accuracy** but missed about **42% of customers who left**. This case study looks at how the choice of metric changes a retention team's decision.
+The model achieved 81% accuracy, yet it missed 42% of customers who left. The [case study](customer-churn/) compares three train/test splits and explains why recall matters when choosing whom to contact.
 
-## Explore by question
+![Among 373 churners, 58% were identified and 42% missed](customer-churn/recall.svg)
 
-| Project | Finding from the saved analysis |
+## Explore the models
+
+| Project | What stood out |
 | --- | --- |
-| [Preparing network event data](HW2/) | Failed logins had the strongest reported correlation with the event label (0.36). |
-| [Customer churn](HW3/) | The classifier caught 58% of churners on the 80/20 split, even with 81% overall accuracy. |
-| [Heart disease classification](HW4/) | The support vector classifier reached a ROC AUC of 0.964 compared with 0.873 for the decision tree on this test set. |
-| [Voting and boosting](HW5/) | Hard voting led on accuracy (73.44% vs. 72.40%). Soft voting led on recall (70% vs. 62%). |
-| [Image compression with PCA](HW6/) | 123 components retained 95% of the variance across 4,096 original features. |
-| [Clustering wine samples](HW7/) | K-means matched the cultivar labels best, while HDBSCAN had the highest silhouette score among its clustered samples. |
-| [Neural network regularization](HW8/) | In the saved run, dropout improved test accuracy from 73.38% to 77.27%. |
-| [Air quality regression](Midterm/) | After removing the −200 missing-value code from the target, the linear model reached an RMSE of 0.4694. |
+| [Air quality](air-quality/) | A missing-value code in the target distorted the regression error. After cleaning, RMSE was 0.4694. |
+| [Image compression](image-compression-pca/) | PCA retained 95% of variance using 123 of 4,096 dimensions. |
+| [Wine clustering](wine-clustering/) | The strongest cluster separation and the closest match to cultivar labels came from different methods. |
+| [Network events](network-event-preprocessing/) | Failed logins showed the strongest reported correlation with the event label, at 0.36. |
+| [Heart disease classification](heart-disease-classification/) | The support vector classifier reached 0.964 ROC AUC and the decision tree reached 0.873. |
+| [Diabetes ensembles](diabetes-ensembles/) | Hard voting led on accuracy. Soft voting caught more positive cases. |
+| [Neural network regularization](neural-network-regularization/) | Dropout improved test accuracy from 73.38% to 77.27% in the saved run. |
 
-[Python foundations](HW1/) covers pandas, plotting and first models. The original assignment paths are preserved for course links. Each project above opens with a short guide to the code and interpretation.
+Each project links to a runnable notebook and the original output. Run the cells in order in Colab. Some datasets require internet access. The health examples are educational.
 
-## Reading the results
-
-Open the notebooks directly on GitHub to see saved outputs. The Colab links on each project page open the computation in a separate runtime. Data downloads may require network access. Package versions and random initialization can change results. The health datasets are classroom exercises only.
+These projects originated in CSC 349 at Saint Joseph’s University. [Original notebooks, written analyses and Python foundations](https://github.com/VladyslavBiblyi/CSC-349-OL1/tree/course-archive) are preserved in the archive.
