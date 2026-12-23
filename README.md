@@ -1,24 +1,33 @@
 # Applied machine learning
 
-[Portfolio](https://github.com/VladyslavBiblyi/Portfolio) · [Counter-Strike analysis](https://github.com/VladyslavBiblyi/Portfolio/tree/main/counter-strike/) · [Music classification](https://github.com/VladyslavBiblyi/Portfolio/tree/main/viral-songs/)
+[Portfolio](https://github.com/VladyslavBiblyi/Portfolio) · [Customer churn](customer-churn/) · [Run locally](#run-locally)
 
 ## [Customer churn prediction](customer-churn/)
 
-The model achieved 81% accuracy, yet it missed 42% of customers who left. The [case study](customer-churn/) compares three train/test splits and explains why recall matters when choosing whom to contact.
+The model identified **215 of 373** customers who left. It missed 158 despite reaching 81% accuracy. Of the 100 customers with the highest scores, 80 left. A random list of the same size would average about 26.
 
-![Among 373 churners, 58% were identified and 42% missed](customer-churn/recall.svg)
+![Among 373 customers who left, 58% were identified and 42% missed](customer-churn/recall.svg)
 
-## Explore the models
+## More projects
 
-| Project | What stood out |
-| --- | --- |
-| [Air quality](air-quality/) | A missing-value code in the target distorted the regression error. After cleaning, RMSE was 0.4694. |
-| [Image compression](image-compression-pca/) | PCA retained 95% of variance using 123 of 4,096 dimensions. |
-| [Wine clustering](wine-clustering/) | The strongest cluster separation and the closest match to cultivar labels came from different methods. |
-| [Network events](network-event-preprocessing/) | Failed logins showed the strongest reported correlation with the event label, at 0.36. |
-| [Heart disease classification](heart-disease-classification/) | The support vector classifier reached 0.964 ROC AUC and the decision tree reached 0.873. |
-| [Diabetes classification](diabetes-models/) | AdaBoost and a neural network had similar ROC AUC scores but identified 31 and 7 of the 54 positives respectively. |
+| Project | Result | Method |
+| --- | --- | --- |
+| [Air quality](air-quality/) | Lasso estimated CO with 0.6293 mg/m³ RMSE on later hours. | Time-series validation |
+| [Image compression](image-compression-pca/) | Logistic regression recognized 77 of 80 images with 111 components, versus 78 using all 4,096 pixels. | PCA and classification |
+| [Wine clustering](wine-clustering/) | K-means with training-derived labels and logistic regression each classified 35 of 36 wines correctly. | Clustering and held-out evaluation |
+| [Network events](network-event-preprocessing/) | Preserving the literal `None` category kept 1,966 records distinct from missing values. | Categorical encoding |
+| [Heart disease](heart-disease-classification/) | A tuned SVC scored 0.950 ROC AUC and a shallow tree scored 0.873 on 61 cases. | Cross-validation and model interpretation |
+| [Diabetes](diabetes-models/) | AdaBoost caught 31 of 54 positives and a neural network caught 7 despite similar ROC AUC scores. | Classification, ensembles and regularization |
 
-Each project links to a notebook with results or a saved run. Run the cells in order in Colab. Some datasets require internet access. The health examples are educational.
+## Run locally
 
-Based on work at Saint Joseph’s University. [Original notebooks, written analyses and Python foundations](https://github.com/VladyslavBiblyi/machine-learning/tree/course-archive) are preserved in the archive.
+Use Python 3.12 in a fresh virtual environment. From the repository root, run
+
+```bash
+python -m pip install -r requirements.txt
+jupyter lab
+```
+
+Open a project notebook and run its cells from the top. The individual project pages also link to Colab. The air, churn, heart and face datasets download on first use. The network and diabetes CSVs are included. Only the optional TensorFlow experiment needs an additional installation, described in [Diabetes](diabetes-models/).
+
+The saved results use the package versions in [requirements.txt](requirements.txt). The health projects are educational. This collection grew out of work at Saint Joseph’s University.

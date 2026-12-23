@@ -1,7 +1,19 @@
 # Image compression and recognition with PCA
 
-[Notebook](faces_pca.ipynb) · [Run in Colab](https://colab.research.google.com/github/VladyslavBiblyi/machine-learning/blob/main/image-compression-pca/faces_pca.ipynb) · [Saved results](https://github.com/VladyslavBiblyi/machine-learning/blob/course-archive/HW6/faces_pca.ipynb) · [All projects](../)
+[Notebook](faces_pca.ipynb) · [Run in Colab](https://colab.research.google.com/github/VladyslavBiblyi/machine-learning/blob/main/image-compression-pca/faces_pca.ipynb) · [All projects](../)
 
-123 components retained 95% of the variance across 4,096 original features. Retaining variance can preserve lighting and background differences as well as useful image detail.
+Logistic regression classified **77 of 80** held-out images correctly after PCA, one fewer than the raw-pixel model. The test set contains two new images of each of the 40 people represented in training.
 
-Compare the reconstructed images at different component counts, then look at classifier performance. Reconstruction quality and recognition accuracy answer different questions.
+| Input | Classifier | Correct |
+| --- | --- | ---: |
+| 4,096 pixels | Logistic regression | 78/80 |
+| PCA | Logistic regression | 77/80 |
+| PCA | RBF SVC | 75/80 |
+| PCA | Soft voting | 73/80 |
+
+## Two PCA fits
+
+- **Image reconstruction** uses all 400 images to illustrate compression. Retaining 95% of variance takes 123 components.
+- **Recognition** learns the basis from 320 training images. The same threshold takes 111 components. The voting model calibrates its SVCs within training folds.
+
+The [Olivetti images](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.fetch_olivetti_faces.html) download through scikit-learn. These results concern known subjects in this collection.

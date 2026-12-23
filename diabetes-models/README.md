@@ -18,6 +18,12 @@ All models use the same stratified split of the [Pima diabetes data](https://www
 
 Open the comparison notebook beside the CSV and run the cells in order with pandas, NumPy, Matplotlib and scikit-learn (tested with 1.8). Colab can fetch the CSV from this repository.
 
-## Earlier experiments
+## Additional experiments
 
-The [voting and boosting notebook](ensembles.ipynb) and [TensorFlow regularization notebook](regularization.ipynb) use different splits and preprocessing. Compare variants within each experiment only. Both use KaggleHub.
+[Ensemble methods](ensembles.ipynb) · [Open in Colab](https://colab.research.google.com/github/VladyslavBiblyi/machine-learning/blob/main/diabetes-models/ensembles.ipynb)
+
+On the same split, soft voting identified 61.1% of positive cases and hard voting identified 53.7%. The forest here uses 500 trees, compared with 300 in the main benchmark.
+
+[Neural network regularization](regularization.ipynb) · [Open in Colab](https://colab.research.google.com/github/VladyslavBiblyi/machine-learning/blob/main/diabetes-models/regularization.ipynb)
+
+The TensorFlow experiment reserves 123 validation rows before fitting preprocessing on 491 rows. The same 154 test cases remain separate. The saved output verifies the split only. Run the training cells to generate the four-model comparison. For local use, install TensorFlow in the notebook environment with `python -m pip install "tensorflow>=2.20,<3"`.
