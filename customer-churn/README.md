@@ -2,13 +2,17 @@
 
 [Notebook](churn_classification.ipynb) · [Run in Colab](https://colab.research.google.com/github/VladyslavBiblyi/machine-learning/blob/main/customer-churn/churn_classification.ipynb) · [All projects](../)
 
+The model flagged newer customers on month-to-month contracts as more likely to leave, so I’d prioritize them for retention calls.
+
+Of the 100 customers the model ranked most likely to leave, **80 actually left**. A random selection of 100 would average 26.5 departures. That’s about **3 times as many** potential departures identified with the same number of calls.
+
+## Model performance
+
 **215 of 373 customers who left were identified** on the primary test split. A model that always predicts “stay” would reach 73.5% accuracy here and miss every departure.
 
 ![The classifier identified 58% and missed 42% of churners](recall.svg)
 
-## Outreach capacity
-
-Ranking the 1,409 held-out customers by model score puts 80 churners in the top 100. Random selection would average 26.5. This measures how well the scores prioritize outreach. Estimating the effect of a retention call would require a controlled intervention.
+The ranking covers 1,409 test customers. A controlled trial would show whether calling high-risk customers improves retention.
 
 ## Split sensitivity
 
