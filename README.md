@@ -4,14 +4,19 @@
 
 ## [Customer churn prediction](customer-churn/)
 
-The model identified **215 of 373** customers who left. It missed 158 despite reaching 81% accuracy. Of the 100 customers with the highest scores, 80 left. A random list of the same size would average about 26.
+The model flagged newer customers on month-to-month contracts as more likely to leave, so I’d prioritize them for retention calls.
+
+Of the 100 customers the model ranked most likely to leave, **80 actually left**. A random selection of 100 would average 26.5 departures. That’s about **3 times as many** potential departures identified with the same number of calls.
+
+Across the full test set, the model identified **215 of 373** customers who left. It missed 158 despite reaching 81% accuracy.
 
 ![Among 373 customers who left, 58% were identified and 42% missed](customer-churn/recall.svg)
 
-## More projects
+## All projects
 
 | Project | Result | Method |
 | --- | --- | --- |
+| [Customer churn](customer-churn/) | 80 of the 100 highest-risk customers left, about 3 times the number expected at random. | Logistic regression and risk ranking |
 | [Air quality](air-quality/) | Lasso estimated CO with 0.6293 mg/m³ RMSE on later hours. | Time-series validation |
 | [Image compression](image-compression-pca/) | Logistic regression recognized 77 of 80 images with 111 components, versus 78 using all 4,096 pixels. | PCA and classification |
 | [Wine clustering](wine-clustering/) | K-means with training-derived labels and logistic regression each classified 35 of 36 wines correctly. | Clustering and held-out evaluation |
